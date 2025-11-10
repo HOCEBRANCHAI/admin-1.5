@@ -1,0 +1,100 @@
+.toggle-button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  background-color: #e0e0e0;
+  color: #666;
+}
+
+.toggle-button.approved {
+  background-color: #4caf50;
+  color: white;
+}
+
+.toggle-button.paid {
+  background-color: #2196f3;
+  color: white;
+}
+
+.toggle-button:hover {
+  opacity: 0.9;
+}
+
+.toggle-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Update existing status badges */
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.status-badge.pending {
+  background-color: #fff3e0;
+  color: #f57c00;
+}
+
+.status-badge.paid {
+  background-color: #e8f5e9;
+  color: #43a047;
+}
+
+.status-badge.overdue {
+  background-color: #ffebee;
+  color: #e53935;
+}
+
+.sortable {
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  position: relative;
+  padding-right: 20px;
+}
+
+.sortable:hover {
+  background-color: #f5f5f5;
+}
+
+.sortable::after {
+  content: attr(data-sort-icon);
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Update existing table styles */
+.invoices-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.invoices-list th {
+  background-color: #f8f9fa;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.invoices-list td {
+  padding: 12px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.invoices-list tr:hover {
+  background-color: #f8f9fa;
+} 
